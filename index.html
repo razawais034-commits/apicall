@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Product Store</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div>
+                <p class="eyebrow">USER DIRECTORY</p>
+                <h1>Users</h1>
+                <p class="subtitle">Browse and find user profiles.</p>
+            </div>
+        </header>
+
+        <div class="search-wrapper">
+            <span class="search-icon">⌕</span>
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search users..."
+            >
+        </div>
+
+        <div id="loading">
+            Loading products...
+        </div>
+
+        <div id="error"></div>
+
+        <div class="products" id="productContainer"></div>
+
+        <div id="pagination" class="pagination">
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
